@@ -22,6 +22,6 @@
 >  
 > private:  
 >  
-> bool vsync = true;  
+> bool enable_antisotropic = false;  
 > bool enable_depth_test = true;  
 > };
