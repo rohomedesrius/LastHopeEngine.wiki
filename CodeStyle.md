@@ -1,7 +1,27 @@
-Variables:
+**Variables - Snake Case**: variable_name
 
-Métodos:
+**Methods - Upper Camel Case**: MethodName
 
-Clases:
+**Classes - Upper Camel Case**: ClassName
 
-Ejemplo:
+**Globals - Screaming Snake Case**: GLOBAL_NAME
+  
+
+
+**Code Example**:
+
+> #define MAX_LIGHTS 8  
+>  
+> class ModuleRenderer3D : public Module  
+> {  
+> public:  
+>  
+> bool Start();  
+> bool CleanUp();  
+> void EnableVSync(bool enable);  
+>  
+> private:  
+>  
+> bool vsync = true;  
+> bool enable_depth_test = true;  
+> };
